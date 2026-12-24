@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="830" viewBox="0 0 640 830" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="desc">
+<title id="desc">ZeroToN · Top eight models ranked by MN Macro SetEM</title>
+<rect width="640" height="830" fill="white"/>
+<text x="20" y="36" fill="#17283b" font-size="25" font-weight="700" text-anchor="start">SetEM (%)</text>
+<circle cx="223" cy="28" r="8" fill="#205d92"/>
+<text x="241" y="36" fill="#205d92" font-size="22" font-weight="650" text-anchor="start">MN Macro</text>
+<rect x="423" y="21" width="14" height="14" fill="#bd5a20"/>
+<text x="448" y="36" fill="#ad4b17" font-size="22" font-weight="650" text-anchor="start">Micro</text>
+<rect x="5" y="94" width="630" height="90" fill="#f2f6fa"/>
+<rect x="5" y="274" width="630" height="90" fill="#f2f6fa"/>
+<rect x="5" y="454" width="630" height="90" fill="#f2f6fa"/>
+<rect x="5" y="634" width="630" height="90" fill="#f2f6fa"/>
+<text x="32" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">50</text>
+<text x="176" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">60</text>
+<text x="320" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">70</text>
+<text x="464" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">80</text>
+<text x="608" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">90</text>
+<text x="18" y="127" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">1.</text>
+<text x="58" y="127" fill="#17283b" font-size="24" font-weight="700" text-anchor="start">Model A</text>
+<text x="352" y="127" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">68.50</text>
+<text x="465" y="127" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">83.14</text>
+<text x="574" y="127" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#1</text>
+<path d="M32 162L608 162" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 157L32 167" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 157L176 167" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 157L320 167" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 157L464 167" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 157L608 167" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M298.4 162L509.22 162" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="298.4" cy="162" r="9" fill="#205d92"/>
+<rect x="501.22" y="154" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="217" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">2.</text>
+<text x="58" y="217" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model B</text>
+<text x="352" y="217" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">68.08</text>
+<text x="465" y="217" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">82.53</text>
+<text x="574" y="217" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#2</text>
+<path d="M32 252L608 252" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 247L32 257" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 247L176 257" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 247L320 257" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 247L464 257" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 247L608 257" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M292.35 252L500.43 252" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="292.35" cy="252" r="9" fill="#205d92"/>
+<rect x="492.43" y="244" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="307" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">3.</text>
+<text x="58" y="307" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model C</text>
+<text x="352" y="307" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">65.43</text>
+<text x="465" y="307" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">73.91</text>
+<text x="574" y="307" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#6</text>
+<path d="M32 342L608 342" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 337L32 347" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 337L176 347" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 337L320 347" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 337L464 347" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 337L608 347" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M254.19 342L376.3 342" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="254.19" cy="342" r="9" fill="#205d92"/>
+<rect x="368.3" y="334" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="397" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">4.</text>
+<text x="58" y="397" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model D</text>
+<text x="352" y="397" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">65.29</text>
+<text x="465" y="397" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">71.98</text>
+<text x="574" y="397" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#7</text>
+<path d="M32 432L608 432" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 427L32 437" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 427L176 437" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 427L320 437" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 427L464 437" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 427L608 437" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M252.18 432L348.51 432" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="252.18" cy="432" r="9" fill="#205d92"/>
+<rect x="340.51" y="424" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="487" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">5.</text>
+<text x="58" y="487" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model E</text>
+<text x="352" y="487" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">64.27</text>
+<text x="465" y="487" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">71.10</text>
+<text x="574" y="487" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#8</text>
+<path d="M32 522L608 522" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 517L32 527" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 517L176 527" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 517L320 527" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 517L464 527" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 517L608 527" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M237.49 522L335.84 522" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="237.49" cy="522" r="9" fill="#205d92"/>
+<rect x="327.84" y="514" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="577" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">6.</text>
+<text x="58" y="577" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model F</text>
+<text x="352" y="577" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">61.52</text>
+<text x="465" y="577" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">79.17</text>
+<text x="574" y="577" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#3</text>
+<path d="M32 612L608 612" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 607L32 617" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 607L176 617" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 607L320 617" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 607L464 617" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 607L608 617" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M197.89 612L452.05 612" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="197.89" cy="612" r="9" fill="#205d92"/>
+<rect x="444.05" y="604" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="667" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">7.</text>
+<text x="58" y="667" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model G</text>
+<text x="352" y="667" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">61.25</text>
+<text x="465" y="667" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">78.45</text>
+<text x="574" y="667" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#4</text>
+<path d="M32 702L608 702" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 697L32 707" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 697L176 707" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 697L320 707" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 697L464 707" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 697L608 707" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M194 702L441.68 702" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="194" cy="702" r="9" fill="#205d92"/>
+<rect x="433.68" y="694" width="16" height="16" fill="#bd5a20"/>
+<text x="18" y="757" fill="#495b6d" font-size="21" font-weight="550" text-anchor="start">8.</text>
+<text x="58" y="757" fill="#17283b" font-size="24" font-weight="500" text-anchor="start">Model H</text>
+<text x="352" y="757" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">59.91</text>
+<text x="465" y="757" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">68.53</text>
+<text x="574" y="757" fill="#495b6d" font-size="21" font-weight="500" text-anchor="middle">#9</text>
+<path d="M32 792L608 792" stroke="#d1dce6" stroke-width="2"/>
+<path d="M32 787L32 797" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M176 787L176 797" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M320 787L320 797" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M464 787L464 797" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M608 787L608 797" stroke="#b0c2d2" stroke-width="1.5"/>
+<path d="M174.7 792L298.83 792" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="174.7" cy="792" r="9" fill="#205d92"/>
+<rect x="290.83" y="784" width="16" height="16" fill="#bd5a20"/>
+<text x="320" y="823" fill="#495b6d" font-size="18" font-weight="500" text-anchor="middle">Rightmost number = rank by Micro SetEM</text>
+</svg>

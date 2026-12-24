@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1202 592" width="1202" height="592" role="img" aria-labelledby="title" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title id="title">ZeroToN • Six illustrative tasks</title>
+<rect x="0" y="0" width="1202" height="592" rx="0" fill="white" stroke="none"/>
+<g font-family="Songti SC, SimSun, Noto Serif CJK SC, serif">
+<rect x="1" y="1" width="400" height="52" rx="0" fill="#f8d4bf" stroke="#808894"/>
+<text x="201" y="36" text-anchor="middle" font-size="29" font-weight="700" fill="#913d26" >Zero   (N = 0)</text>
+<g transform="translate(1 53)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#fff6ee" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >意图识别</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="4" width="17" height="29" rx="8.5" fill="#f4a380"/><path d="M11 23a15.5 15.5 0 0031 0M26.5 39v8M18 47h17M5 16v9M47 16v9"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“明早七点叫醒我。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >用户表达了哪些意图？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >播放音乐</text>
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >加入歌单</text>
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >查询天气</text>
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#fff6ee" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#913d26" >∅</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 0</text>
+</g>
+<rect x="401" y="1" width="400" height="52" rx="0" fill="#c9e4fb" stroke="#808894"/>
+<text x="601" y="36" text-anchor="middle" font-size="29" font-weight="700" fill="#184e87" >One   (N = 1)</text>
+<g transform="translate(401 53)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#f2f8fe" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >阅读理解</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#b5d7fb" d="M3 8Q16 5 26 13Q37 5 49 8V43Q37 40 26 47Q15 40 3 43Z"/><path d="M26 13V46M9 16l11 3M9 23l11 3M9 30l11 3M43 16l-11 3M43 23l-11 3M43 30l-11 3"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“小林先走，小陈最后一个走。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >谁比小陈先离开？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >小陈</text>
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >小林</text>
+<path d="M354 167l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >两人都没有</text>
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#f2f8fe" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#184e87" >{ B }</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 1</text>
+</g>
+<rect x="801" y="1" width="400" height="52" rx="0" fill="#c5ecd9" stroke="#808894"/>
+<text x="1001" y="36" text-anchor="middle" font-size="29" font-weight="700" fill="#146743" >Many   (N ≥ 2)</text>
+<g transform="translate(801 53)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#effaf3" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >对话状态追踪</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h33v23H17l-8 8V28H4Z" fill="#cceadf"/><path d="M19 19h30v21h-5v7l-9-7H19Z" fill="#99caa9"/><path d="M26 27H42M26 33H37M11 13H28"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“找一家北边的便宜酒店。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >用户明确了哪些条件？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >区域为北部</text>
+<path d="M354 137l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >提供无线网络</text>
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >价格低</text>
+<path d="M354 197l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#effaf3" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#146743" >{ A, C }</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 2</text>
+</g>
+<g transform="translate(1 322)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#fff6ee" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >商品匹配</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6H8L15 33H42L49 14H10" fill="#f9ce8a"/><path d="M14 34L11 39H42M23 14L25 32M36 14L34 32M13 23H45"/><circle cx="18" cy="46" r="3.6" fill="#887777"/><circle cx="39" cy="46" r="3.6" fill="#887777"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“我要一根红色的双头 USB-C 线。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >哪些商品完全符合要求？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >蓝色双头 USB-C 线</text>
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >红色 HDMI 线</text>
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >红色双头 USB-A 线</text>
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#fff6ee" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#913d26" >∅</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 0</text>
+</g>
+<g transform="translate(401 322)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#f2f8fe" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >情感理解</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="26" r="22" fill="#ffe4a1"/><path d="M14 19l7 2M38 19l-7 2M17 25v3M35 25v3M20 39q6-10 12 0"/><path d="M45 4Q34 17 45 17Q56 17 45 4" fill="#87ceee"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“我特别害怕黑暗。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >说话人明确表达了哪些情绪？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >愤怒</text>
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >喜悦</text>
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >恐惧</text>
+<path d="M354 197l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#f2f8fe" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#184e87" >{ C }</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 1</text>
+</g>
+<g transform="translate(801 322)">
+<rect x="0" y="0" width="400" height="269" rx="0" fill="#fff" stroke="#808894"/>
+<rect x="0" y="0" width="400" height="45" rx="0" fill="#effaf3" stroke="#808894"/>
+<text x="16" y="31" text-anchor="start" font-size="23" font-weight="700" fill="#192332" >合同分析</text>
+<g transform="translate(350 4) scale(.71)" fill="none" stroke="#384253" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#e8dcf6" d="M9 3H33L44 14V48H9Z"/><path d="M33 4V14H43M15 16H25M15 23H36M15 30H31M15 39h7"/><path d="M28 38l5 5 13-16" stroke="#188363" stroke-width="4"/></g>
+<text x="16" y="79" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >“每月自动续费，不提供退款。”</text>
+<text x="16" y="110" text-anchor="start" font-size="20" font-weight="600" fill="#192332" >条款明确包含哪些内容？</text>
+<text x="18" y="145" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(A)</text>
+<text x="61" y="145" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >按月续费</text>
+<path d="M354 137l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<text x="18" y="175" text-anchor="start" font-size="21" font-weight="700" fill="#087552" >(B)</text>
+<text x="61" y="175" text-anchor="start" font-size="20" font-weight="700" fill="#087552" >不予退款</text>
+<path d="M354 167l6 6 13-15" fill="none" stroke="#138562" stroke-width="3.8" />
+<text x="18" y="205" text-anchor="start" font-size="21" font-weight="400" fill="#192332" >(C)</text>
+<text x="61" y="205" text-anchor="start" font-size="20" font-weight="400" fill="#192332" >收取解约费</text>
+<rect x="0" y="222" width="400" height="47" rx="0" fill="#effaf3" stroke="#808894"/>
+<text x="16" y="254" text-anchor="start" font-size="21" font-weight="700" fill="#192332" >答案集合</text>
+<text x="123" y="254" text-anchor="start" font-size="25" font-weight="700" fill="#146743" >{ A, B }</text>
+<text x="380" y="254" text-anchor="end" font-size="21" font-weight="400" fill="#192332" font-style="italic">M = 3,  N = 2</text>
+</g>
+</g>
+</svg>

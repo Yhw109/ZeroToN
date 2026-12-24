@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="21" viewBox="0 0 414 21" role="img" aria-labelledby="title" font-family="Verdana,Arial,sans-serif" text-anchor="middle" font-size="11" fill="white">
+<title id="title">12,128 examples · 19 sources · 6 task families · SetEM</title>
+<g transform="translate(0 0)">
+<rect width="116" height="21" fill="#4e5258" rx="3"/><rect x="65" width="51" height="21" fill="#177db0" rx="3"/><rect x="65" width="4" height="21" fill="#177db0"/>
+<text x="32.5" y="14.5">Examples</text><text x="90.5" y="14.5">12,128</text></g>
+<g transform="translate(122 0)">
+<rect width="82" height="21" fill="#4e5258" rx="3"/><rect x="56" width="26" height="21" fill="#168259" rx="3"/><rect x="56" width="4" height="21" fill="#168259"/>
+<text x="28" y="14.5">Sources</text><text x="69" y="14.5">19</text></g>
+<g transform="translate(210 0)">
+<rect width="104" height="21" fill="#4e5258" rx="3"/><rect x="40" width="64" height="21" fill="#b85c20" rx="3"/><rect x="40" width="4" height="21" fill="#b85c20"/>
+<text x="20" y="14.5">Tasks</text><text x="72" y="14.5">6 families</text></g>
+<g transform="translate(320 0)">
+<rect width="94" height="21" fill="#4e5258" rx="3"/><rect x="46" width="48" height="21" fill="#6752a0" rx="3"/><rect x="46" width="4" height="21" fill="#6752a0"/>
+<text x="23" y="14.5">Metric</text><text x="70" y="14.5">SetEM</text></g>
+</svg>

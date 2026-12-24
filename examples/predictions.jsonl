@@ -1,0 +1,6 @@
+{"id":"intent","pred":[]}
+{"id":"reading","pred":["B"]}
+{"id":"hotel","pred":["A"]}
+{"id":"product","pred":[]}
+{"id":"emotion","pred":["C"]}
+{"id":"contract","pred":["B","A"]}

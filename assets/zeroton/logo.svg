@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 182" width="205" height="182" role="img" aria-labelledby="title" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title id="title">ZeroToN</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="102" cy="168" rx="74" ry="8" fill="#586299" opacity=".13"/>
+<g stroke="#642F31" stroke-width="4.1" fill="#FF975F">
+<path d="M58 109C25 119 32 87 20 89C5 93 21 154 68 130M149 112C182 118 170 84 186 88C201 95 183 151 135 131"/>
+<path d="M67 118C43 135 26 119 18 139C13 152 31 159 34 148Q30 140 40 141Q58 149 70 138M137 117C156 137 172 118 184 136C194 153 170 161 169 148Q175 141 163 142Q146 150 132 137"/>
+<path d="M101 26C68 25 48 52 48 83C48 107 63 109 52 132C47 144 33 138 34 149C36 164 62 162 74 144C76 158 60 161 72 168C85 174 98 154 101 144C106 158 116 174 130 168C142 162 125 157 128 144C141 162 166 165 169 149C170 139 154 144 150 131C140 110 156 106 156 82C156 51 136 26 101 26Z"/>
+</g>
+<path d="M58 98Q102 142 147 97Q134 124 146 142Q135 140 126 126Q116 138 124 159Q112 152 103 132Q92 153 78 159Q85 141 77 127Q69 141 53 144Q66 127 58 98" fill="#FFBE81"/>
+<path d="M64 58Q74 40 93 39" fill="none" stroke="#FFD69E" stroke-width="9"/>
+<g fill="#FFE3BF" stroke="#27324A" stroke-width="4.6">
+<circle cx="79" cy="85" r="19"/><circle cx="125" cy="85" r="19"/>
+<path d="M98 83Q102 80 106 83M60 80L51 77M144 80L153 77" fill="none"/>
+</g>
+<g fill="#26263E"><ellipse cx="81" cy="86" rx="6.5" ry="9"/><ellipse cx="123" cy="86" rx="6.5" ry="9"/></g>
+<g fill="white"><circle cx="83" cy="82" r="2.6"/><circle cx="125" cy="82" r="2.6"/></g>
+<path d="M95 105Q102 116 109 105" stroke="#682730" stroke-width="3.8" fill="none"/>
+<g fill="#F07153"><ellipse cx="65" cy="106" rx="8" ry="4"/><ellipse cx="139" cy="106" rx="8" ry="4"/></g>
+<g transform="translate(3 60) rotate(-15 20 20)"><rect width="35" height="35" rx="6" fill="#FFF" stroke="#446A9C" stroke-width="4"/></g>
+<g transform="translate(166 55) rotate(15 20 20)"><rect width="35" height="35" rx="6" fill="#E4FFF6" stroke="#187E70" stroke-width="4"/><path d="M8 17L15 24 29 7" stroke="#18866B" stroke-width="5" fill="none"/></g>
+<path d="M140 22L151 10M153 33L168 29M53 29L41 19" stroke="#F2A132" stroke-width="5" fill="none"/>
+<path d="M103 17L108 6 119 2 108 -2 103 -13 99 -2 87 2 99 6Z" transform="translate(10 10) scale(.86)" fill="#F9B443"/>
+</g>
+</svg>

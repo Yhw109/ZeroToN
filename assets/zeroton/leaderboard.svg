@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="534" viewBox="0 0 1200 534" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="desc">
+<title id="desc">ZeroToN · Top eight models ranked by MN Macro SetEM</title>
+<rect width="1200" height="534" fill="white"/>
+<text x="20" y="36" fill="#17283b" font-size="28" font-weight="700" text-anchor="start">SetEM (%)</text>
+<circle cx="275" cy="28" r="8" fill="#205d92"/>
+<text x="293" y="36" fill="#205d92" font-size="22" font-weight="650" text-anchor="start">MN Macro</text>
+<rect x="468" y="21" width="14" height="14" fill="#bd5a20"/>
+<text x="493" y="36" fill="#ad4b17" font-size="22" font-weight="650" text-anchor="start">Micro</text>
+<text x="20" y="84" fill="#495b6d" font-size="20" font-weight="600" text-anchor="start">Rank</text>
+<text x="96" y="84" fill="#495b6d" font-size="20" font-weight="600" text-anchor="start">Model</text>
+<text x="845" y="84" fill="#205d92" font-size="20" font-weight="600" text-anchor="middle">MN Macro</text>
+<text x="970" y="84" fill="#ad4b17" font-size="20" font-weight="600" text-anchor="middle">Micro</text>
+<text x="1118" y="84" fill="#495b6d" font-size="20" font-weight="600" text-anchor="middle">Micro rank</text>
+<rect x="5" y="97" width="1190" height="51" fill="#f2f6fa"/>
+<rect x="5" y="199" width="1190" height="51" fill="#f2f6fa"/>
+<rect x="5" y="301" width="1190" height="51" fill="#f2f6fa"/>
+<rect x="5" y="403" width="1190" height="51" fill="#f2f6fa"/>
+<text x="219" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">50</text>
+<path d="M219 97L219 505" stroke="#d1dce6" stroke-width="1.5"/>
+<text x="353.75" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">60</text>
+<path d="M353.75 97L353.75 505" stroke="#d1dce6" stroke-width="1.5"/>
+<text x="488.5" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">70</text>
+<path d="M488.5 97L488.5 505" stroke="#d1dce6" stroke-width="1.5"/>
+<text x="623.25" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">80</text>
+<path d="M623.25 97L623.25 505" stroke="#d1dce6" stroke-width="1.5"/>
+<text x="758" y="81" fill="#495b6d" font-size="19" font-weight="500" text-anchor="middle">90</text>
+<path d="M758 97L758 505" stroke="#d1dce6" stroke-width="1.5"/>
+<text x="42" y="130" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">1</text>
+<text x="96" y="130" fill="#17283b" font-size="23" font-weight="700" text-anchor="start">Model A</text>
+<text x="845" y="130" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">68.50</text>
+<text x="970" y="130" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">83.14</text>
+<text x="1118" y="130" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#1</text>
+<path d="M468.29 122L665.56 122" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="468.29" cy="122" r="9" fill="#205d92"/>
+<rect x="657.56" y="114" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="181" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">2</text>
+<text x="96" y="181" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model B</text>
+<text x="845" y="181" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">68.08</text>
+<text x="970" y="181" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">82.53</text>
+<text x="1118" y="181" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#2</text>
+<path d="M462.63 173L657.34 173" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="462.63" cy="173" r="9" fill="#205d92"/>
+<rect x="649.34" y="165" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="232" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">3</text>
+<text x="96" y="232" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model C</text>
+<text x="845" y="232" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">65.43</text>
+<text x="970" y="232" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">73.91</text>
+<text x="1118" y="232" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#6</text>
+<path d="M426.92 224L541.19 224" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="426.92" cy="224" r="9" fill="#205d92"/>
+<rect x="533.19" y="216" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="283" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">4</text>
+<text x="96" y="283" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model D</text>
+<text x="845" y="283" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">65.29</text>
+<text x="970" y="283" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">71.98</text>
+<text x="1118" y="283" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#7</text>
+<path d="M425.03 275L515.18 275" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="425.03" cy="275" r="9" fill="#205d92"/>
+<rect x="507.18" y="267" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="334" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">5</text>
+<text x="96" y="334" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model E</text>
+<text x="845" y="334" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">64.27</text>
+<text x="970" y="334" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">71.10</text>
+<text x="1118" y="334" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#8</text>
+<path d="M411.29 326L503.32 326" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="411.29" cy="326" r="9" fill="#205d92"/>
+<rect x="495.32" y="318" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="385" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">6</text>
+<text x="96" y="385" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model F</text>
+<text x="845" y="385" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">61.52</text>
+<text x="970" y="385" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">79.17</text>
+<text x="1118" y="385" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#3</text>
+<path d="M374.23 377L612.07 377" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="374.23" cy="377" r="9" fill="#205d92"/>
+<rect x="604.07" y="369" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="436" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">7</text>
+<text x="96" y="436" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model G</text>
+<text x="845" y="436" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">61.25</text>
+<text x="970" y="436" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">78.45</text>
+<text x="1118" y="436" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#4</text>
+<path d="M370.59 428L602.36 428" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="370.59" cy="428" r="9" fill="#205d92"/>
+<rect x="594.36" y="420" width="16" height="16" fill="#bd5a20"/>
+<text x="42" y="487" fill="#495b6d" font-size="21" font-weight="550" text-anchor="middle">8</text>
+<text x="96" y="487" fill="#17283b" font-size="23" font-weight="500" text-anchor="start">Model H</text>
+<text x="845" y="487" fill="#205d92" font-size="23" font-weight="700" text-anchor="middle">59.91</text>
+<text x="970" y="487" fill="#ad4b17" font-size="23" font-weight="600" text-anchor="middle">68.53</text>
+<text x="1118" y="487" fill="#495b6d" font-size="22" font-weight="500" text-anchor="middle">#9</text>
+<path d="M352.54 479L468.69 479" stroke="#8da7bc" stroke-width="4.5"/>
+<circle cx="352.54" cy="479" r="9" fill="#205d92"/>
+<rect x="460.69" y="471" width="16" height="16" fill="#bd5a20"/>
+</svg>
