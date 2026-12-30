@@ -1,5 +1,13 @@
 <p align="center"><img src="assets/zeroton/zeroton.svg" alt="ZeroToN" width="395"></p>
 
+<p align="center">
+  <strong>LingDT-Decision-Fast-1.1</strong><br>
+  <a href="https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.1"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-E6B422?style=flat-square&amp;logo=huggingface&amp;logoColor=white"></a>
+  <a href="https://www.modelscope.cn/collections/antdigital/LingDT-Decision-Fast-11"><img alt="ModelScope" src="https://img.shields.io/badge/ModelScope-624AFF?style=flat-square&amp;logo=modelscope&amp;logoColor=white"></a>
+  <a href="https://openrouter.ai/antdigital"><img alt="OpenRouter · Ant Digital" src="https://img.shields.io/badge/OpenRouter-Ant_Digital-242424?style=flat-square&amp;logo=openrouter&amp;logoColor=white"></a>
+  <a href="https://maas.antdigital.com/models/modelservice-1795057387430001240"><img alt="DTMaaS" src="https://img.shields.io/badge/DTMaaS-1562DD?style=flat-square"></a>
+</p>
+
 <p align="center"><a href="./README.md">English</a> · 简体中文 · <a href="https://huggingface.co/datasets/antdigital-ai/ZeroToN">Hugging Face</a></p>
 
 **给定一组候选项，哪些符合要求？可能一个也没有，也可能有多个。**
